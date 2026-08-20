@@ -1,7 +1,7 @@
 We have created a free tool to convert Magento 2 store data into WooCommerce-compatible CSV format.
 You can use this tool to convert your product, customer, and order data into CSV files ready for import — products go straight into WooCommerce's own back-office Import screen, while customers and orders are written in the exact format expected by the WebToffee Order, Coupon, Subscription Import Export plugin. Unlike some other platforms, WooCommerce does have a built-in CSV Import screen for Products — but it has no native importer at all for Customers or Orders, so those two always go in through a companion plugin instead.
 
-Please see the detailed instructions at:
+Please see the detailed instructions at: **https://firstwireapp.com/blog/magento-2-to-woocommerce-migration-free-tool/**
 
 See the code and guide below.
 
